@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">StairsAuto</string>
+    <string name="a11y_desc">Infinite Stairs 자동 점프</string>
+</resources>
